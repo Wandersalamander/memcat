@@ -16,9 +16,9 @@
 <section id="short">
 <h2>In short</h2>
 <ul>
-<li>The app has no account, no ads and no tracking of its own. We run no server and receive no data from the app.</li>
+<li>The app has no account, no ads and no tracking of its own. We run no server and receive no data from the app. All that can reach us is an e-mail you send us or a review you write on Google Play.</li>
 <li>What you practise, your own words, your recordings and your progress are stored on your phone, not with us.</li>
-<li>A few things do reach others, each only when you use the feature: translations use a Google library that sends Google information about your phone and about how the translation ran (not the text); downloading the on-device AI fetches a file from Hugging Face; looking a word up on a website opens that website in your browser.</li>
+<li>A few things do reach others; section 3 lists them all. The main ones, each only when you use the feature: translations use a Google library that sends Google information about your phone and about how the translation ran (Google states: not the text); downloading the on-device AI fetches a file from Hugging Face; looking a word up on a website opens that website in your browser.</li>
 </ul>
 </section>
 
@@ -42,51 +42,53 @@ E-mail: <a href="mailto:memcat.vocabs@gmail.com">memcat.vocabs@gmail.com</a></p>
 <li>problem reports you save, and, only if you switch it on, a debug log of how your practice went (Settings › Debug log). Both stay on the phone unless you send or export them yourself;</li>
 <li>the time zones your phone has been in, to time the reminder when you travel.</li>
 </ul>
-<p>You delete all of it by deleting the app or its data in your phone’s settings. Settings › Reset progress deletes the progress of one language.</p>
+<p>It is kept until you delete it. You delete all of it on your phone by deleting the app or its data in your phone’s settings. Settings › Reset progress deletes the progress of one language. A copy in Android’s backup (section 3.5) and files you saved yourself are not deleted that way: those are in your hands.</p>
 </section>
 
 <section id="out">
 <h2>3. What leaves your phone, and when</h2>
 
 <h3 id="mlkit">3.1 Translations (Google ML Kit)</h3>
-<p>The app can translate a sentence card, a word you look up and a meaning it suggests for your own word. The text is translated on your phone by ML Kit, a software library from Google. <strong>The text itself is not sent.</strong> Google states that ML Kit translates on the device and does not send what is translated to its servers.</p>
-<p>ML Kit is switched on only when you agree to it. The app asks before the first translation, and you can switch it off again at any time in Settings; after that ML Kit no longer runs, and everything else in the app keeps working.</p>
+<p>The app can translate a sentence card, a word you look up and a meaning it suggests for your own word. The text is translated on your phone by ML Kit, a software library from Google. <strong>Google states that the text itself is not sent:</strong> ML Kit translates on the device and does not send what is translated to Google’s servers.</p>
+<p>ML Kit is switched on only when you agree to it. The app asks before the first translation, and you can switch it off again at any time in Settings › Automatic translations; after that ML Kit no longer runs, and everything else in the app keeps working.</p>
 <p>While it is switched on, ML Kit downloads language models from Google’s servers, and it sends Google information for diagnostics and usage statistics:</p>
 <ul>
 <li>about your phone: maker, model, Android version and build, language and country setting, time zone, the kind of network and the mobile network operator;</li>
 <li>about the app: its name and version;</li>
 <li>randomly created numbers that stand for this installation of the app (among them a Firebase installation ID). They are not your name, your Google account or your phone number, and they are not put into your backup or carried to a new phone;</li>
-<li>about the translation: the two languages, how long it took, how much text went in and came out (not the text), which models were downloaded, and errors.</li>
+<li>about the translation: the two languages, how long it took, how much text went in and came out (not the text), which models were downloaded, and errors;</li>
+<li>your IP address, as with every connection to the internet.</li>
 </ul>
-<p>This data is sent encrypted. It goes straight from your phone to Google; we never receive it and cannot look at it or delete it. For collecting this data on your phone and sending it to Google, we and Google may be jointly responsible (Art. 26 GDPR): we decided to build ML Kit into the app, and the app starts it only after your yes. As we never receive the data, only Google can show it to you or delete it. You can stop the sending at any time in Settings. If you write to us about it, we will answer and pass your request on to Google. For what Google does with the data afterwards, Google alone is responsible. For people in the European Economic Area and Switzerland that is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Google uses the data to measure, maintain and improve ML Kit and to detect misuse. It may be processed in the USA; Google LLC is certified under the EU–US and the Swiss–US Data Privacy Framework.</p>
+<p>This data is sent encrypted. It goes straight from your phone to Google; we never receive it and cannot look at it or delete it. For collecting this data on your phone and sending it to Google, we and Google may be jointly responsible (Art. 26 GDPR): we decided to build ML Kit into the app, and the app starts it only after your yes. As we never receive the data, only Google can show it to you or delete it. You can stop the sending at any time in Settings. If you write to us about it, we will answer and pass your request on to Google. For what Google does with the data afterwards, Google alone is responsible. For people in the European Economic Area and Switzerland that is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland; for everyone else Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA. Google states that it uses the data to measure, maintain and improve ML Kit and to detect misuse, and that it does not pass it on to others. Google does not say how long it keeps it. It may be processed in the USA; Google LLC is certified under the EU–US and the Swiss–US Data Privacy Framework.</p>
 <p>Legal basis: your consent (Art. 6(1)(a) GDPR, and § 25(1) of the German TDDDG for what is stored on and read from your phone). Withdrawing it does not undo what was sent before.</p>
 <p>More from Google: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
 
 <h3 id="ai">3.2 Downloading the on-device AI (Hugging Face)</h3>
-<p>If you tap Download in Settings › On-device AI, the app fetches the AI model, one file of about 2.6 GB, from Hugging Face (huggingface.co and its download servers under hf.co, which run at Amazon Web Services in the USA). If the download is interrupted, it goes on by itself until it is finished or you cancel it.</p>
+<p>If you tap Download model in Settings › On-device AI, the app fetches the AI model, one file of about 2.6 GB, from Hugging Face (huggingface.co and its download servers under hf.co, which run at Amazon Web Services in the USA). If the download is interrupted, it goes on by itself until it is finished or you cancel it.</p>
 <p>As with every download, Hugging Face and its hosting provider learn your IP address, the time, which file is requested and the name of the app that asks (“MemCat”). The app sends no account, no identifier and nothing about what you learn. We do not receive this data.</p>
-<p>The provider is Hugging Face, Inc., USA; its establishment in the EU is Hugging Face SAS, 9 rue des Colonnes, 75002 Paris, France. Hugging Face decides itself what it does with this data: see <a href="https://huggingface.co/privacy">its privacy policy</a>. Its servers are in the USA; the download cannot happen without your phone connecting to them, and it starts only because you ask for it (Art. 49(1)(b) GDPR, Art. 17(1)(b) FADP).</p>
+<p>The provider is Hugging Face, Inc., USA; its establishment in the EU is Hugging Face SAS, 9 rue des Colonnes, 75002 Paris, France. Hugging Face decides itself what it does with this data and how long it keeps it: see <a href="https://huggingface.co/privacy">its privacy policy</a>. Its servers are in the USA; the download cannot happen without your phone connecting to them, and it starts only because you ask for it (Art. 49(1)(b) GDPR, Art. 17(1)(b) FADP).</p>
 <p>Legal basis: Art. 6(1)(b) GDPR, the download is the function you asked for. The app works without it. Once the model is on your phone it runs without the internet, and Settings can delete it.</p>
 
 <h3 id="web">3.3 Looking a word up on a website</h3>
-<p>The form of one of your own cards has buttons that open the word, or its meaning, on a dictionary website in your browser: Linguee or DeepL (both DeepL SE, Cologne, Germany) or Wiktionary (Wikimedia Foundation, Inc., USA). Only when you tap one, your browser sends the word or the meaning and the two languages to that website, as part of the page’s address. Before the first time the app tells you so. The app itself loads nothing and reads nothing from the website; from there on the website’s own privacy policy applies.</p>
+<p>The form of one of your own cards has buttons that open the word, or its meaning, on a dictionary website in your browser: Linguee or DeepL (both DeepL SE, Cologne, Germany) or Wiktionary (Wikimedia Foundation, Inc., USA). Only when you tap one, your browser sends the word or the meaning and the two languages to that website, as part of the page’s address, and the website learns your IP address. Before the first time the app tells you so. The app itself loads nothing and reads nothing from the website; from there on the website’s own privacy policy applies.</p>
 <p>The same goes for the links in Settings › Credits &amp; licences and for the link to this policy: a tap opens the page in your browser.</p>
 
 <h3 id="tts">3.4 Voices</h3>
 <p>Words and sentences are read aloud by your phone’s own speech software (on most phones “Speech Recognition &amp; Synthesis” from Google), which gets the text to speak. The app picks voices that are installed on your phone. If you choose a voice marked “online”, or your speech software works online by itself, the text is sent to that software’s provider, under its terms.</p>
 
 <h3 id="backup">3.5 Android’s backup and moving to a new phone</h3>
-<p>If backup is switched on in your phone’s settings, Android saves your progress and settings in the app to your own Google account (encrypted with your screen lock on current Android versions) and copies them when you move to a new phone. This is a function of your phone and your Google account; we have no access to it. The AI model and ML Kit’s own files are left out.</p>
-<p>Settings › Backup also lets you save your progress as a file wherever you choose. That file holds your progress and your own words.</p>
+<p>If backup is switched on in your phone’s settings, Android saves your progress, your own words and your settings in the app to your own Google account (Google states: encrypted with your screen lock on current Android versions) and copies them when you move to a new phone. This is a function of your phone and your Google account; we have no access to it. The AI model and ML Kit’s own files are left out. So are saved problem reports, the debug log and your recording.</p>
+<p>Settings › Backup &amp; restore also lets you save your progress as a file wherever you choose. That file holds your progress, your own words and your settings.</p>
 
-<h3 id="mail">3.6 Reports you send us by e-mail</h3>
-<p>“Report a problem” on a card saves a report on your phone. If you choose Send, your own e-mail app opens with the report (the word, its meaning, the sentence shown, what kind of problem, your note, the app’s version) addressed to us. Nothing goes out until you send that e-mail. If you do, we receive it with your e-mail address, use it only to fix the problem and to answer you, and delete it when the matter is done, at the latest after one year. Legal basis: Art. 6(1)(f) GDPR, our interest in fixing errors you report.</p>
+<h3 id="mail">3.6 Reports and other e-mails you send us</h3>
+<p>“Report a problem” on a card saves a report on your phone. If you choose Send, your own e-mail app opens with the report (your note and the kind of problem; the card: its language, the exercise, the word and its meaning, whether it is one of your own words, the sentence shown and where it came from; the app’s version) addressed to us. Nothing goes out until you send that e-mail.</p>
+<p>If you send us this or any other e-mail, we receive it with your e-mail address, use it only for what you wrote about and to answer you, and delete it when the matter is done, at the latest after one year. Our mailbox is with Gmail, so Google keeps these e-mails for us: Google Ireland Limited (address in section 3.1). They may be processed in the USA, where Google LLC is certified under the EU–US and the Swiss–US Data Privacy Framework. Legal basis: Art. 6(1)(f) GDPR, our interest in fixing errors you report and in answering you.</p>
 
 <h3 id="play">3.7 Google Play</h3>
-<p>You get the app from Google Play. For installing and updating it, Google processes data under its own privacy policy. Google shows us statistics that do not name you: how many installs, ratings, and, if you allowed your phone to share usage and diagnostics data with Google, reports of crashes.</p>
+<p>You get the app from Google Play. For installing and updating it, Google processes data under its own privacy policy. Google shows us statistics that do not name you: how many installs, ratings, and, if you allowed your phone to share usage and diagnostics data with Google, reports of crashes. If you write a rating or a review on Google Play, we see it with the name Google Play shows, and may answer it there (Art. 6(1)(f) GDPR, our interest in hearing what is wrong and answering).</p>
 
 <h3 id="site">3.8 This website</h3>
-<p>This page is hosted with GitHub Pages. When you open it, GitHub logs your IP address and stores it for security purposes, as every web server learns the address that asks for a page. The page has no cookies, fonts, scripts or counters of ours and loads nothing from other servers, and we get no data about who reads it. The provider is GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, together with GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, the Netherlands. GitHub may process the address in the USA; it states that it is certified under the EU–US Data Privacy Framework and uses the EU’s standard contractual clauses. Legal basis: Art. 6(1)(f) GDPR, our interest in putting this policy where everyone can read it. More: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+<p>This page is hosted with GitHub Pages. When you open it, GitHub learns your IP address, as every web server learns the address that asks for a page; GitHub states that it logs and stores it for security purposes. The page has no cookies, fonts, scripts or counters of ours and loads nothing from other servers, and we get no data about who reads it. The provider is GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, together with GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, the Netherlands. GitHub may process the address in the USA; it states that it is certified under the EU–US Data Privacy Framework and uses the EU’s standard contractual clauses. Legal basis: Art. 6(1)(f) GDPR, our interest in putting this policy where everyone can read it. More: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 </section>
 
 <section id="permissions">
@@ -98,7 +100,7 @@ E-mail: <a href="mailto:memcat.vocabs@gmail.com">memcat.vocabs@gmail.com</a></p>
 <li><strong>Start after a restart, vibration</strong>: to set the reminder again after the phone restarts, and for a short buzz in the exercises.</li>
 <li><strong>Working in the background, keeping the phone awake</strong>: asked for by software libraries inside the app (the AI software and Android’s library for background work). They give access to no data of yours.</li>
 </ul>
-<p>The app does not use your location, contacts, calendar, camera, photos or files, and no advertising ID.</p>
+<p>The app does not use your location, contacts, calendar, camera or photos, and no advertising ID. It reads or writes a file only where you choose one yourself: when you save or load your progress, or save the debug log.</p>
 </section>
 
 <section id="ai-text">
@@ -108,12 +110,14 @@ E-mail: <a href="mailto:memcat.vocabs@gmail.com">memcat.vocabs@gmail.com</a></p>
 
 <section id="children">
 <h2>6. Children and young people</h2>
-<p>The app is made for learners aged 13 and older and is not directed at children under 13. If you are under 16, ask a parent or guardian before you agree to the translations in section 3.1.</p>
+<p>The app is made for learners aged 13 and older and is not directed at children under 13. If you are under 16, you may agree to the translations in section 3.1 only if a parent or guardian agrees too.</p>
 </section>
 
 <section id="rights">
 <h2>7. Your rights</h2>
-<p>Under the GDPR you have the right to ask us what data we hold about you (Art. 15), to have it corrected (Art. 16) or deleted (Art. 17), to have its use restricted (Art. 18), to receive it (Art. 20), to object to its use (Art. 21), and to withdraw a consent at any time (Art. 7(3)). The Swiss FADP gives you rights of the same kind (Art. 25 to 32). In practice we hold nothing from the app: the only data we can ever have is an e-mail you sent us. For the data Google or Hugging Face hold, turn to them; we will help you if you write to us.</p>
+<p>Under the GDPR you have the right to ask us what data we hold about you (Art. 15), to have it corrected (Art. 16) or deleted (Art. 17), to have its use restricted (Art. 18), to receive it (Art. 20), to object to its use (Art. 21), and to withdraw a consent at any time (Art. 7(3)). The Swiss FADP gives you rights of the same kind (Art. 25 to 32). In practice we hold nothing from the app: the only data we can ever have is an e-mail you sent us or a review you wrote on Google Play. For the data Google or Hugging Face hold, turn to them; we will help you if you write to us.</p>
+<p><strong>Your right to object:</strong> where we use data because of an interest of our own (sections 3.6 to 3.8), you can object at any time, for reasons that come from your own situation (Art. 21 GDPR).</p>
+<p>You do not have to give any data to use the app. Without your yes to the translations (section 3.1) there are no automatic translations, and without the download in section 3.2 there is no on-device AI; everything else works without them.</p>
 <p>You can also complain to a data protection authority, for example the one where you live. In Switzerland that is the Federal Data Protection and Information Commissioner (FDPIC).</p>
 </section>
 
